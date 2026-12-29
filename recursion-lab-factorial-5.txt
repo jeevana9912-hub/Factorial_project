@@ -1,0 +1,64 @@
+RECURSION LAB — Factorial Calculation Report
+===========================================
+Generated: 29/12/2026, 13:34:30
+Input (n): 5
+Result (5!): 120
+Formula: 5 × 4 × 3 × 2 × 1 = 120
+Total Function Calls: 5
+Peak Call Stack Depth: 5
+Time Complexity: O(n)
+Space Complexity: O(n)
+
+Step-by-Step Execution Trace
+----------------------------
+Step 1 [CALL]: Call factorial(5)
+  Detail: Push factorial(5) onto the call stack. It needs factorial(4) before it can multiply by 5.
+  Call Stack (bottom -> top): [factorial(5)]
+
+Step 2 [CALL]: Call factorial(4)
+  Detail: Push factorial(4) onto the call stack. It needs factorial(3) before it can multiply by 4.
+  Call Stack (bottom -> top): [factorial(5) -> factorial(4)]
+
+Step 3 [CALL]: Call factorial(3)
+  Detail: Push factorial(3) onto the call stack. It needs factorial(2) before it can multiply by 3.
+  Call Stack (bottom -> top): [factorial(5) -> factorial(4) -> factorial(3)]
+
+Step 4 [CALL]: Call factorial(2)
+  Detail: Push factorial(2) onto the call stack. It needs factorial(1) before it can multiply by 2.
+  Call Stack (bottom -> top): [factorial(5) -> factorial(4) -> factorial(3) -> factorial(2)]
+
+Step 5 [CALL]: Call factorial(1)
+  Detail: Push factorial(1) onto the call stack and check the base condition (1 <= 1).
+  Call Stack (bottom -> top): [factorial(5) -> factorial(4) -> factorial(3) -> factorial(2) -> factorial(1)]
+
+Step 6 [BASE]: Base Condition Reached: factorial(1) = 1
+  Detail: Since 1 <= 1, recursion stops here. No further calls are made, and 1 is returned up the stack.
+  Call Stack (bottom -> top): [factorial(5) -> factorial(4) -> factorial(3) -> factorial(2) -> factorial(1)]
+
+Step 7 [RETURN]: Return factorial(2) = 2
+  Detail: factorial(1) returned 1. Multiply 2 × 1 = 2 and pop factorial(2) from the stack.
+  Call Stack (bottom -> top): [factorial(5) -> factorial(4) -> factorial(3) -> factorial(2)]
+
+Step 8 [RETURN]: Return factorial(3) = 6
+  Detail: factorial(2) returned 2. Multiply 3 × 2 = 6 and pop factorial(3) from the stack.
+  Call Stack (bottom -> top): [factorial(5) -> factorial(4) -> factorial(3)]
+
+Step 9 [RETURN]: Return factorial(4) = 24
+  Detail: factorial(3) returned 6. Multiply 4 × 6 = 24 and pop factorial(4) from the stack.
+  Call Stack (bottom -> top): [factorial(5) -> factorial(4)]
+
+Step 10 [RETURN]: Return factorial(5) = 120
+  Detail: factorial(4) returned 24. Multiply 5 × 24 = 120 and pop factorial(5) from the stack.
+  Call Stack (bottom -> top): [factorial(5)]
+
+Step 11 [COMPLETE]: Execution Complete: 5! = 120
+  Detail: factorial(5) returned 120 and was popped from the call stack. The stack is now completely empty.
+  Call Stack (bottom -> top): []
+
+Return Value Progression
+------------------------
+  factorial(1) = 1  (factorial(1) = 1)
+  factorial(2) = 2  (2 × factorial(1) = 2 × 1 = 2)
+  factorial(3) = 6  (3 × factorial(2) = 3 × 2 = 6)
+  factorial(4) = 24  (4 × factorial(3) = 4 × 6 = 24)
+  factorial(5) = 120  (5 × factorial(4) = 5 × 24 = 120)
